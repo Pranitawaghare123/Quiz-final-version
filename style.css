@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Times, serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.sub-div {
+    padding: 60px;
+    border: solid 2px rgb(161, 152, 152);
+    height: 40vh;
+    border-radius: 15px;
+    width: 50vw;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.2s;
+    display: none;
+}
+
+.sub-div:hover {
+    border: solid 3px rgb(43, 37, 37);
+}
+
+#heading {
+    font-size: 35px;
+    color: rgb(0, 0, 0);
+}
+
+#heading i {
+    font-size: 25px;
+    padding: 5px;
+    color: #333;
+}
+
+.ansOption {
+    margin-top: 35px;
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    grid-template-rows: auto auto;
+    gap: 15px;
+}
+
+#one {
+    background-color: #f9f9f9ff;
+    border: solid rgb(0, 0, 0) 2px;
+    height: 6vh;
+    text-align: center;
+    border-radius: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-size: 20px;
+    font-weight: 500;
+}
+#one:hover{
+   border: solid rgb(98, 96, 96) 2px;
+}
+#two {
+     background-color: #f9f9f9ff;
+    border: solid rgb(0, 0, 0) 2px;
+    height: 6vh;
+    text-align: center;
+    border-radius: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-size: 20px;
+    font-weight: 500;
+}
+#two:hover{
+   border: solid rgb(98, 96, 96) 2px;
+}
+#three {
+ background-color: #f9f9f9ff;
+    border: solid rgb(0, 0, 0) 2px;
+    height: 6vh;
+    text-align: center;
+    border-radius: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-size: 20px;
+    font-weight: 500;
+}
+#three:hover{
+   border: solid rgb(98, 96, 96) 2px;
+}
+#four {
+    background-color: #f9f9f9ff;
+    border: solid rgb(0, 0, 0) 2px;
+    height: 6vh;
+    text-align: center;
+    border-radius: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-size: 20px;
+    font-weight: 500;
+}
+#four:hover{
+   border: solid rgb(98, 96, 96) 2px;
+}
+
+.button {
+    position: relative;
+    top: 15%;
+    left: 65%;
+    padding: 10px;
+
+}
+
+#button-next {
+    background-color: rgb(7, 24, 99);
+    font-size: 20px;
+    padding: 5px 25px;
+    color: white;
+    font-weight: bold;
+    outline: none;
+    border: none;
+    border-radius: 12px;
+    margin-right: 10px;
+    transition: all 0.2s;
+}
+
+#Submit {
+    background-color: rgb(7, 24, 99);
+    font-size: 20px;
+    padding: 5px 25px;
+    color: white;
+    font-weight: bold;
+    outline: none;
+    border: none;
+    border-radius: 12px;
+    transition: all 0.2s;
+    display: none;
+}
+
+#button-next:hover {
+    background-color: rgb(71, 92, 197);
+}
+
+#Submit:hover {
+    background-color: rgb(71, 92, 197);
+}
+
+.front-page {
+    margin-top: 40px;
+    text-align: center;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.front-page h1 {
+    font-size: 55px;
+}
+
+.subheading {
+    margin-top: 10px;
+    font-size: 2rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.features ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.features li {
+    margin: 10px 0;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+#start {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: rgb(7, 24, 99);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#start:hover {
+    background-color: rgb(112, 70, 218);
+}
+
+.result{
+    border:solid black 2px;
+    background-color: white;
+    display: none;
+    height:50vh;
+    width: 50vw;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 30px;
+padding-left: 70px;
+border-radius:20px ;
+
+    
+}
+.result h2{
+    margin-bottom: 10px;
+    font-size: 50px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 30px;
+}
+.result p{
+    font-size: 25px;
+    color: #2c2b2b;
+    margin-bottom: 10px;
+    margin-left: 70px;
+    font-weight: 800;
+}
+
+.result span{
+    font-size:24px ;
+    color: rgb(37, 36, 36);
+    padding-left: 20px;
+    font-weight: 500;
+}
+#playAgain{
+    background-color: rgb(7, 24, 99);
+    font-size: 20px;
+    padding: 5px 25px;
+    color: white;
+    font-weight: bold;
+    outline: none;
+    border: none;
+    border-radius: 12px;
+    transition: all 0.2s;
+    margin-top: 15px;
+    margin-left: 20%;
+}
+#playAgain{
+  background-color: rgb(71, 92, 197);   
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="main">
+        <div class="front-page">
+            <h1>🧠 Welcome to the Ultimate Quiz App!</h1>
+            <p class="subheading">Test your knowledge, challenge yourself, and learn something new every day.</p>
+
+            <div class="features">
+                <ul>
+                    <li>✔️ Multiple Categories: Science, History, Technology, and more</li>
+                    <li>✔️ Timed Quizzes to boost your speed</li>
+                    <li>✔️ Score Tracking and Feedback</li>
+                    <li>✔️ Mobile Friendly and Easy to Use</li>
+                </ul>
+            </div>
+
+            <button id="start" onclick="StartQuiz()">Start Quiz</button>
+        </div>
+
+
+        <div class="sub-div">
+            <h2 id="heading" "></h2>
+            <div class=" ansOption">
+                <button id="one"></button>
+                <button id="two"></button>
+                <button id="three"></button>
+                <button id="four"></button>
+        </div>
+        <div class="button">
+            <button id="button-next" onclick="nextQuestion()">Next</button>
+            <button id="Submit" onclick="SubmitQuiz()">Submit</button>
+
+        </div>
+
+    </div>
+    </div>
+    <div class="result">
+        <h2>🎉 Quiz Completed!</h2>
+        <p><strong>Total Questions:</strong> <span id="totalQ"></span></p>
+        <p><strong>Correct Answers:</strong> <span id="correctQ"></span></p>
+        <p><strong>Wrong Answers:</strong> <span id="wrongQ"></span></p>
+        <p><strong>Your Score:</strong> <span id="scorePercent"></span>%</p>
+        <button id="playAgain" onclick="restartQuiz()">Play Again</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
